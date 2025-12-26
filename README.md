@@ -18,11 +18,6 @@
 -   **💾 Backup & Restore**: Export your library to a JSON file and restore it on any device.
 -   **🎨 Modern UI**: A sleek, dark-themed interface with smooth animations and dynamic layouts.
 
-## 📱 Screenshots
-
-| Explore | Details | Library | Profile |
-|:---:|:---:|:---:|:---:|
-| *(Add Screenshot)* | *(Add Screenshot)* | *(Add Screenshot)* | *(Add Screenshot)* |
 
 ## 🚀 Installation (APK)
 
